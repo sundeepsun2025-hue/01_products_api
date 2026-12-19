@@ -16,7 +16,7 @@ spec:
   spec:
     containers:
     - name: productscontainer
-      image: sundocker001
+      image: sundocker001/products
       ports:
       - containerPort: 8080
 ---
